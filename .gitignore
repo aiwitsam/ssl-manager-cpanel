@@ -1,0 +1,20 @@
+# Configuration with sensitive credentials
+config.conf
+
+# SSH password helper
+.ssh_pass.sh
+
+# Logs
+*.log
+ssl_manager.log
+
+# Domain list (user-specific)
+domains.txt
+
+# Temporary files
+*.tmp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
